@@ -1,0 +1,17 @@
+{
+  "name": "TENG — Developer | Creator | Digital Innovator",
+  "short_name": "TENG.",
+  "description": "Explore TENG's digital portfolio, featuring software development, AI, automation, cloud technology, and creative digital experiences.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#05070B",
+  "theme_color": "#05070B",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="teng-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080D18" />
+      <stop offset="100%" stop-color="#05070B" />
+    </linearGradient>
+    <linearGradient id="teng-accent" x1="12" y1="14" x2="52" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1677FF" />
+      <stop offset="55%" stop-color="#00D9FF" />
+      <stop offset="100%" stop-color="#855CFF" />
+    </linearGradient>
+    <linearGradient id="teng-stroke" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1677FF" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#00D9FF" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#855CFF" stop-opacity="0.5" />
+    </linearGradient>
+  </defs>
+
+  <!-- Base container -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#teng-bg)" stroke="url(#teng-stroke)" stroke-width="2" />
+
+  <!-- Subtle inner geometric frame -->
+  <path
+    d="M14 10H50L54 14V50L50 54H14L10 50V14L14 10Z"
+    stroke="#1677FF"
+    stroke-opacity="0.18"
+    stroke-width="1"
+  />
+
+  <!-- Stylized TENG geometric T monogram -->
+  <path
+    d="M15 20H49L46 27H35.5V47H28.5V27H18L15 20Z"
+    fill="url(#teng-accent)"
+  />
+
+  <!-- Futuristic cyan node dot (TENG.) -->
+  <circle cx="46" cy="44" r="4" fill="#00D9FF" />
+  <circle cx="46" cy="44" r="6.5" stroke="#00D9FF" stroke-opacity="0.35" stroke-width="1" />
+</svg>

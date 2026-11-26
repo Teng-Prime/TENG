@@ -1,0 +1,30 @@
+export const profile = {
+  name: "TENG",
+  tagline: "THINK. BUILD. INNOVATE.",
+  title: "Full-Stack Developer & Digital Innovator",
+  roles: [
+    "Full-Stack Developer",
+    "Software Developer",
+    "AI Creator",
+    "Automation Builder",
+    "Technology Enthusiast",
+    "Digital Innovator",
+  ],
+  email: "hello@teng.dev",
+  location: "Available Worldwide",
+  status: "Available for New Projects",
+  bio: "I'm a technology-driven creator passionate about software development, artificial intelligence, cybersecurity, automation, and building digital products. I enjoy exploring emerging technologies, solving complex problems, experimenting with creative ideas, and turning concepts into real-world solutions.",
+  philosophy: ["THINK DIFFERENTLY.", "BUILD FEARLESSLY.", "INNOVATE CONSTANTLY."],
+  stats: [
+    { label: "Projects Completed", value: "10+", icon: "Layers" },
+    { label: "Technologies Explored", value: "30+", icon: "Cpu" },
+    { label: "Years of Experience", value: "3+", icon: "Calendar" },
+    { label: "Current Focus", value: "AI & Cloud", icon: "Zap" },
+  ],
+  social: {
+    github: "https://github.com/teng",
+    linkedin: "https://linkedin.com/in/teng",
+    facebook: "https://facebook.com/teng",
+    email: "hello@teng.dev",
+  },
+};
