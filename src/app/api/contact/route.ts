@@ -170,7 +170,7 @@ export async function POST(req: NextRequest) {
   const webhookUrl = process.env.CONTACT_WEBHOOK_URL?.trim();
 
   if (resendApiKey) {
-    const toEmail = process.env.CONTACT_TO_EMAIL?.trim() || "hello@teng.dev";
+    const toEmail = process.env.CONTACT_TO_EMAIL?.trim() || "ngylyteng@gmail.com";
     const fromEmail =
       process.env.CONTACT_FROM_EMAIL?.trim() || "TENG Portfolio <onboarding@resend.dev>";
 

@@ -62,10 +62,10 @@ const NAV_LINKS: FooterNavLink[] = [
 ];
 
 const SOCIAL_LINKS: FooterSocialLink[] = [
-  { label: "GitHub", href: "https://github.com/teng", icon: Github, external: true },
-  { label: "LinkedIn", href: "https://linkedin.com/in/teng", icon: Linkedin, external: true },
-  { label: "Facebook", href: "https://facebook.com/teng", icon: Facebook, external: true },
-  { label: "Email", href: "mailto:hello@teng.dev", icon: Mail, external: false },
+  { label: "GitHub", href: "https://github.com/Teng-Prime", icon: Github, external: true },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/lyteng-ngy-340310404/", icon: Linkedin, external: true },
+  { label: "Facebook", href: "https://www.facebook.com/TengDev/", icon: Facebook, external: true },
+  { label: "Email", href: "mailto:ngylyteng@gmail.com", icon: Mail, external: false },
 ];
 
 // Deterministic particle positions for clean SSR hydration
@@ -433,7 +433,7 @@ export default function Footer() {
               </h3>
               <div className="space-y-3 text-sm text-white/50">
                 <a
-                  href="mailto:hello@teng.dev"
+                  href="mailto:ngylyteng@gmail.com"
                   data-cursor="button"
                   onMouseEnter={playHover}
                   onClick={playClick}
@@ -441,7 +441,7 @@ export default function Footer() {
                 >
                   <Mail className="w-4 h-4 text-brand-cyan shrink-0" aria-hidden="true" />
                   <span className="relative">
-                    <span>hello@teng.dev</span>
+                    <span>ngylyteng@gmail.com</span>
                     <span
                       aria-hidden="true"
                       className="absolute -bottom-0.5 left-0 right-0 h-px origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-300 bg-gradient-to-r from-brand-blue to-brand-cyan"

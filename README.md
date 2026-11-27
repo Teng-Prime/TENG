@@ -199,7 +199,7 @@ All environment variables are optional and only used by [src/app/api/contact/rou
 | Variable | Required | Default | Description |
 | :--- | :--- | :--- | :--- |
 | `RESEND_API_KEY` | No | `""` | Resend API key used to send contact submissions via `https://api.resend.com/emails`. |
-| `CONTACT_TO_EMAIL` | No | `hello@teng.dev` | Recipient email address used when `RESEND_API_KEY` is configured. |
+| `CONTACT_TO_EMAIL` | No | `ngylyteng@gmail.com` | Recipient email address used when `RESEND_API_KEY` is configured. |
 | `CONTACT_FROM_EMAIL` | No | `TENG Portfolio <onboarding@resend.dev>` | Verified sender identity used when `RESEND_API_KEY` is configured. |
 | `CONTACT_WEBHOOK_URL` | No | `""` | HTTP/HTTPS webhook endpoint used if `RESEND_API_KEY` is not set. |
 
@@ -269,4 +269,4 @@ No `LICENSE` file is currently present in this repository, and `package.json` is
 
 - **GitHub:** [https://github.com/Teng-Prime](https://github.com/Teng-Prime)
 - **Repository:** [https://github.com/Teng-Prime/TENG](https://github.com/Teng-Prime/TENG)
-- **Email (configured placeholder in codebase):** `hello@teng.dev`
+- **Email (configured placeholder in codebase):** `ngylyteng@gmail.com`

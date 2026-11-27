@@ -10,7 +10,7 @@ export const profile = {
     "Technology Enthusiast",
     "Digital Innovator",
   ],
-  email: "hello@teng.dev",
+  email: "ngylyteng@gmail.com",
   location: "Available Worldwide",
   status: "Available for New Projects",
   bio: "I'm a technology-driven creator passionate about software development, artificial intelligence, cybersecurity, automation, and building digital products. I enjoy exploring emerging technologies, solving complex problems, experimenting with creative ideas, and turning concepts into real-world solutions.",
@@ -22,9 +22,9 @@ export const profile = {
     { label: "Current Focus", value: "AI & Cloud", icon: "Zap" },
   ],
   social: {
-    github: "https://github.com/teng",
-    linkedin: "https://linkedin.com/in/teng",
-    facebook: "https://facebook.com/teng",
-    email: "hello@teng.dev",
+    github: "https://github.com/Teng-Prime",
+    linkedin: "https://www.linkedin.com/in/lyteng-ngy-340310404/",
+    facebook: "https://www.facebook.com/TengDev/",
+    email: "ngylyteng@gmail.com",
   },
 };

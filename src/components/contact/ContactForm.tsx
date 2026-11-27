@@ -43,7 +43,7 @@ interface SelectServiceDetail {
   subject?: string;
 }
 
-const CONTACT_EMAIL = "hello@teng.dev";
+const CONTACT_EMAIL = "ngylyteng@gmail.com";
 
 /** Sanitize user text by removing angle brackets and ASCII control characters. */
 function sanitizeInput(value: string): string {
@@ -222,7 +222,7 @@ export default function ContactForm() {
     } catch {
       setIsError(true);
       setErrorMessage(
-        "Network error while contacting the server. Please check your connection or email hello@teng.dev directly."
+        "Network error while contacting the server. Please check your connection or email ngylyteng@gmail.com directly."
       );
     } finally {
       setIsLoading(false);

@@ -46,8 +46,8 @@ const SOCIAL_LINKS: SocialItem[] = [
   {
     id: "mail",
     label: "Email",
-    handle: "hello@teng.dev",
-    href: "mailto:hello@teng.dev",
+    handle: "ngylyteng@gmail.com",
+    href: "mailto:ngylyteng@gmail.com",
     icon: Mail,
     accent: "#00D9FF",
     external: false,
@@ -55,8 +55,8 @@ const SOCIAL_LINKS: SocialItem[] = [
   {
     id: "github",
     label: "GitHub",
-    handle: "github.com/teng",
-    href: "https://github.com/teng",
+    handle: "github.com/Teng-Prime",
+    href: "https://github.com/Teng-Prime",
     icon: Github,
     accent: "#F5F7FF",
     external: true,
@@ -64,8 +64,8 @@ const SOCIAL_LINKS: SocialItem[] = [
   {
     id: "linkedin",
     label: "LinkedIn",
-    handle: "linkedin.com/in/teng",
-    href: "https://linkedin.com/in/teng",
+    handle: "linkedin.com/in/lyteng-ngy-340310404",
+    href: "https://www.linkedin.com/in/lyteng-ngy-340310404/",
     icon: Linkedin,
     accent: "#1677FF",
     external: true,
@@ -73,8 +73,8 @@ const SOCIAL_LINKS: SocialItem[] = [
   {
     id: "facebook",
     label: "Facebook",
-    handle: "facebook.com/teng",
-    href: "https://facebook.com/teng",
+    handle: "facebook.com/TengDev",
+    href: "https://www.facebook.com/TengDev/",
     icon: Facebook,
     accent: "#855CFF",
     external: true,
